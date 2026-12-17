@@ -7,6 +7,10 @@ Deterministic, standard-library only, no network access.
 import os
 from pathlib import Path
 
+# Ratio rationale: 3g matcha to 160g milk keeps the tea present but
+# not bitter once 120g ice melts in; 40g water at 78°C is just enough
+# to whisk a smooth, frothy paste without scalding the matcha, and
+# 10g syrup sweetens lightly so the layering stays clean and visible.
 LINE = 'Whisk 3g ceremonial matcha with 40g water at 78°C until frothy. Put 120g ice in a glass, add 10g simple syrup and 160g cold milk, then pour the matcha slowly over the top so it layers. Stir before drinking.'
 
 
